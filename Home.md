@@ -4,7 +4,7 @@
 
 The program contains one class, HasamiShogiGame. The programs classes and method description is below. 
 
-`. Class HasamiShogiGame:
+Class HasamiShogiGame:
 	“““A simulator for playing an abstract board game, Hasami 						
           Shogi”””
 	def __init__(self):
