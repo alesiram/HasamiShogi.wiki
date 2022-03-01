@@ -1,10 +1,10 @@
 # Welcome to the Hasami Shogi Game wiki!
 
-Below you will find program details. 
+## Below you will find program details. 
 
 The program contains one class, HasamiShogiGame. The programs classes and method description is below. 
 
-Class HasamiShogiGame:
+``Class HasamiShogiGame:
 	“““A simulator for playing an abstract board game, Hasami 						
           Shogi”””
 	def __init__(self):
@@ -24,7 +24,7 @@ Class HasamiShogiGame:
 				pass
 
 		def make_move(self, start_pos, end_pos):
-		“““Two parameter requirement, strings that represent 							the square moved from and the square moved to. 								For example, make_move('b3', 'b9'). If the square 							being moved from does not contain a piece 								belonging to the player whose turn it is, or if 							the indicated move is not legal, or if the game 							has already been won, then it should just return 							False. Otherwise it should make the indicated 								move, remove any captured pieces, update the game 							state if necessary, update whose turn it is, and 							return True.”””
+		“““Two parameter requirement, strings that represent ``							the square moved from and the square moved to. 								For example, make_move('b3', 'b9'). If the square 							being moved from does not contain a piece 								belonging to the player whose turn it is, or if 							the indicated move is not legal, or if the game 							has already been won, then it should just return 							False. Otherwise it should make the indicated 								move, remove any captured pieces, update the game 							state if necessary, update whose turn it is, and 							return True.”””
 				pass
 
 		def get_square_occupant(self):
