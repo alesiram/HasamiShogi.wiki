@@ -4,7 +4,7 @@
 
 The program contains one class, HasamiShogiGame. The programs classes and method description is below. 
 
-``Class HasamiShogiGame:
+`. Class HasamiShogiGame:
 	“““A simulator for playing an abstract board game, Hasami 						
           Shogi”””
 	def __init__(self):
@@ -20,16 +20,17 @@ The program contains one class, HasamiShogiGame. The programs classes and method
 				pass
 
 		def get_num_captured_pieces(self, player_captured):
-		“““One parameter requirement, either RED' or 'BLACK', 						and returns the number of pieces of that color 								that have been captured.”””
+		“““One parameter requirement, either RED' or 'BLACK', and returns the number of pieces of that color 								that have been captured.”””
 				pass
 
 		def make_move(self, start_pos, end_pos):
-		“““Two parameter requirement, strings that represent ``							the square moved from and the square moved to. 								For example, make_move('b3', 'b9'). If the square 							being moved from does not contain a piece 								belonging to the player whose turn it is, or if 							the indicated move is not legal, or if the game 							has already been won, then it should just return 							False. Otherwise it should make the indicated 								move, remove any captured pieces, update the game 							state if necessary, update whose turn it is, and 							return True.”””
+		“““Two parameter requirement, strings that represent the square moved from and the square moved to. 								For example, make_move('b3', 'b9'). If the square being moved from does not contain a piece 								belonging to the player whose turn it is, or if the indicated move is not legal, or if the game 							has already been won, then it should just return False. Otherwise it should make the indicated 								move, remove any captured pieces, update the game state if necessary, update whose turn it is, and 							return True.”””
 				pass
 
 		def get_square_occupant(self):
-		“““One parameter requirement, a string representing a 						square (such as 'i7'), and returns 'RED', 								'BLACK', or 'NONE', depending on whether the 								specified square is occupied by a red piece, a 								black piece, or neither.”””
+		“““One parameter requirement, a string representing a square (such as 'i7'), and returns 'RED', 								'BLACK', or 'NONE', depending on whether the specified square is occupied by a red piece, a 								black piece, or neither.”””
 				pass
+   `
 
 
 	
